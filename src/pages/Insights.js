@@ -5,7 +5,7 @@ function Insights() {
   const { transactions } = useApp();
 
   const expenseTxs = transactions.filter((t) => t.type === "expense");
-  const incomeTxs = transactions.filter((t) => t.type === "income");
+  // const incomeTxs = transactions.filter((t) => t.type === "income");
 
   const expenseMap = {};
   expenseTxs.forEach((t) => {
